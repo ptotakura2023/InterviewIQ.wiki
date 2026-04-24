@@ -14,3 +14,4 @@ Secrets cannot be exposed (For deployment). They should be encoded and put in se
 REad about environmentalise the application.properties with different yaml
 Read about OWASP rules
 solid principles in java
+Read about different types of DBs and try to integrate all the DBs in the application (PostgreSQl, MongoDb, Inmemory H2)
