@@ -1,0 +1,1 @@
+Flyway DB migration - Added Spring-starter-flyway dependency to pom.xml
