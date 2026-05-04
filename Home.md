@@ -20,3 +20,14 @@ Read about OWASP rules
 solid principles in java
 
 Read about different types of DBs and try to integrate all the DBs in the application (PostgreSQl, MongoDb, Inmemory H2)
+
+----
+Avoid unnecessary overloading when ApiResponse returns success
+add status for the success, error responses in ApiResponse.java
+
+----
+what are the different ways to encrypt and decrypt apart from spring security 
+CREATE a postman collection as well where we can add number of users from postman
+Add non prod and prod environments for collection objects of endpoints 
+try to integrate an intermediate layer that hides the REST endpoint calls
+For client ID and client secrets , what are the different servers that provide this mechanism or which spring boot server can we use? 
