@@ -31,3 +31,7 @@ CREATE a postman collection as well where we can add number of users from postma
 Add non prod and prod environments for collection objects of endpoints 
 try to integrate an intermediate layer that hides the REST endpoint calls
 For client ID and client secrets , what are the different servers that provide this mechanism or which spring boot server can we use? 
+
+----
+//Try to do the pattern matchings not only for email but also for other fields in the form (RegisterPage.jsx)
+//Also integrate calendars or scroll bars or different libraries present in react 
