@@ -35,3 +35,7 @@ For client ID and client secrets , what are the different servers that provide t
 ----
 //Try to do the pattern matchings not only for email but also for other fields in the form (RegisterPage.jsx)
 //Also integrate calendars or scroll bars or different libraries present in react 
+----
+Write a git commands documentation explaning about different git commands, when to use them and what they do
+Try to learn about jacoco TDD
+---
