@@ -39,3 +39,6 @@ For client ID and client secrets , what are the different servers that provide t
 Write a git commands documentation explaning about different git commands, when to use them and what they do
 Try to learn about jacoco TDD
 ---
+
+Read about different types of injections (constructor injection and ?)
+write question and answers on what is the different types of libraries used while development
