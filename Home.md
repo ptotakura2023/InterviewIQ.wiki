@@ -42,3 +42,9 @@ Try to learn about jacoco TDD
 
 Read about different types of injections (constructor injection and ?)
 write question and answers on what is the different types of libraries used while development
+
+---
+What are the JUnit versions that are present and from which version is the latest Spring version compatible with? Create a documentation and add it in the docs folder
+REad about maven commands and try to understand it 
+
+get to know about the difference in between the type of spring annotations used and how theyre applied
