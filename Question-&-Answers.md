@@ -1,0 +1,35 @@
+# # Backend Libraries
+
+Q1: What is Spring Boot and why do we use it in InterviewIQ?
+Spring Boot is a framework that makes building Java REST APIs fast by auto-configuring everything. We use it as the backbone of our backend — it manages all layers from controller to database.
+
+Q2: What is Spring Data JPA and what does it do?
+It connects our Java code to the PostgreSQL database. Instead of writing raw SQL, we just define repository interfaces like UserRepository and Spring generates the queries automatically.
+
+Q3: What is Spring Security and what role does it play?
+It handles all authentication and authorization. In InterviewIQ it protects endpoints, manages BCrypt password encoding, and validates JWT tokens on every incoming request.
+
+Q4: What is Flyway and why is it important?
+Flyway is a database migration tool. It runs SQL scripts (like V1__create_users_table.sql) automatically when the app starts, keeping the database schema in sync with the code across all environments.
+
+Q5: What is Lombok and how does it help?
+Lombok generates boilerplate code like getters, setters, and constructors at compile time using annotations. @Data on the User entity replaces hundreds of lines of repetitive code.
+
+Q6: What is the JJWT library used for?
+JJWT (Java JWT) is used to generate and verify JWT tokens. In JwtService.java we use Jwts.builder() to create tokens and Jwts.parser() to validate them.
+
+Q7: What is the PostgreSQL JDBC driver?
+It is the connector between Java and PostgreSQL. Without it, HikariCP cannot open a connection to the database. It is added as a runtime dependency since we never reference it directly in code.
+
+Q8: What is HikariCP?
+It is a connection pool that manages database connections efficiently. Instead of opening a new connection for every request, it reuses existing ones. Spring Boot includes it by default.
+
+Q9: What is the Bean Validation library used for?
+It provides annotations like @NotBlank, @Email, @Size, and @Pattern that validate incoming request data automatically before the controller method runs.
+
+Q10: What is Mockito used for in testing?
+Mockito creates fake (mock) versions of dependencies in unit tests. We used it to mock UserRepository and PasswordEncoder in AuthControllerTest so no real database is needed.
+
+
+# # Frontend Libraries
+Q1:
