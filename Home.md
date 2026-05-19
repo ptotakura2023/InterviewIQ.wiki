@@ -48,3 +48,7 @@ What are the JUnit versions that are present and from which version is the lates
 REad about maven commands and try to understand it 
 
 get to know about the difference in between the type of spring annotations used and how theyre applied
+
+---
+in the flyway db, check if we have backup for the data. Try adding multiple users
+we are dropping the data everytime we run the script. come up with another alternative for this problem
