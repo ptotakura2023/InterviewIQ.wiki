@@ -52,3 +52,8 @@ get to know about the difference in between the type of spring annotations used 
 ---
 in the flyway db, check if we have backup for the data. Try adding multiple users
 we are dropping the data everytime we run the script. come up with another alternative for this problem
+
+---
+keep the candidate and interviewer linked as they have access to specific applications
+Try to include the following roles interviwer-admin, candidate-admin, check if they are needed.
+gather the data on how the jobs look like on job boards (take some screenshots)
