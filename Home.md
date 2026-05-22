@@ -16,7 +16,6 @@ Secrets cannot be exposed (For deployment). They should be encoded and put in se
 REad about environmentalise the application.properties with different yaml
 
 -----
-Try to read about regression test cases and practice how to write them.
 
 Read about OWASP rules
 
@@ -60,3 +59,8 @@ we are dropping the data everytime we run the script. come up with another alter
 keep the candidate and interviewer linked as they have access to specific applications
 Try to include the following roles interviwer-admin, candidate-admin, check if they are needed.
 gather the data on how the jobs look like on job boards (take some screenshots)
+
+---
+Try to read about regression test cases and practice how to write them.
+check if you can add est time and completion time in jira sprints
+also add the git commit id's for each task or stories in jira 
