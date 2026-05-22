@@ -3,3 +3,8 @@
               private ObjectMapper objectMapper = new ObjectMapper();
 3. FLyway used Drop table and everytime we run the application, does the table gets created everytime?
 solution: Flyway uses flyway_Schema_history table which tracks the versions of the sql scripts which were previously ran by flyway and it doesn't rerun  them for every application restart.
+
+4. How does java class knows that it should run the application-test.properties?
+solution: In a Spring Boot environment, your Java class "knows" to use application-test.properties primarily through Spring Profiles or explicit annotations.
+     a. The @ActiveProfiles Annotation: Placing @ActiveProfiles("test") on your test class explicitly tells Spring to load application-test.properties.
+     b. Environment Variables: Setting spring.profiles.active=test in your IDE run configuration or as a system property (-Dspring.profiles.active=test).
