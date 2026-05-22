@@ -15,6 +15,9 @@ Secrets cannot be exposed (For deployment). They should be encoded and put in se
 
 REad about environmentalise the application.properties with different yaml
 
+-----
+Try to read about regression test cases and practice how to write them.
+
 Read about OWASP rules
 
 solid principles in java
