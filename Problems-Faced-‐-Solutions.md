@@ -8,3 +8,5 @@ solution: Flyway uses flyway_Schema_history table which tracks the versions of t
 solution: In a Spring Boot environment, your Java class "knows" to use application-test.properties primarily through Spring Profiles or explicit annotations.
      a. The @ActiveProfiles Annotation: Placing @ActiveProfiles("test") on your test class explicitly tells Spring to load application-test.properties.
      b. Environment Variables: Setting spring.profiles.active=test in your IDE run configuration or as a system property (-Dspring.profiles.active=test).
+5. current_role has some issues with postgreSQL and it is not being recognised as a column?
+solution: 
