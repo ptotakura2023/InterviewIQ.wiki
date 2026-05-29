@@ -30,6 +30,13 @@ It provides annotations like @NotBlank, @Email, @Size, and @Pattern that validat
 Q10: What is Mockito used for in testing?
 Mockito creates fake (mock) versions of dependencies in unit tests. We used it to mock UserRepository and PasswordEncoder in AuthControllerTest so no real database is needed.
 
+Q11: what is @Transactional in a service class?
+@Transactional in a Spring service class automatically wraps database operations inside a single database transaction. It ensures data integrity by following the "all-or-nothing" rule.
+How It Works----Automatic Commit: Saves all database changes if the method finishes successfully.Automatic Rollback: Undoes all database changes if the method throws a runtime exception.Proxy Pattern: Spring creates a proxy wrapper around your service bean to manage begin, commit, and rollback commands.
+
+Q12: why is @AuthenticationPrincipal used in a controller?
+@AuthenticationPrincipal resolves the currently logged-in user directly into a Spring MVC controller method parameter. It eliminates the need to manually fetch the user from the security context.
+Why Use It?---Reduces Boilerplate: Replaces multiple lines of security lookup code with a single annotation.Direct Access: Injects your custom user details object (e.g., UserDetails or a custom domain user) immediately.Type Safety: Automatically casts the principal to your specified class type.Testability: Makes controllers easier to unit test by allowing you to pass a mock user object into the method.
 
 # # Frontend Libraries
 Q1:
