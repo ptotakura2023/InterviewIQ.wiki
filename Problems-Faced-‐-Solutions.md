@@ -9,4 +9,4 @@ solution: In a Spring Boot environment, your Java class "knows" to use applicati
      a. The @ActiveProfiles Annotation: Placing @ActiveProfiles("test") on your test class explicitly tells Spring to load application-test.properties.
      b. Environment Variables: Setting spring.profiles.active=test in your IDE run configuration or as a system property (-Dspring.profiles.active=test).
 5. current_role has some issues with postgreSQL and it is not being recognised as a column?
-solution: 
+solution: The column name current_role is a predefined term in postgreSQL, so I had to change it to job_title in order to solve the error
