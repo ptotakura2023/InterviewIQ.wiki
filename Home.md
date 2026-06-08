@@ -64,3 +64,7 @@ gather the data on how the jobs look like on job boards (take some screenshots)
 Try to read about regression test cases and practice how to write them.
 check if you can add est time and completion time in jira sprints
 also add the git commit id's for each task or stories in jira 
+
+---
+Do research on whether to use .js or .jsx extensions in frontend.(what is the standard industry procedure?)
+do the screenshots on tabs in frontend UI. How they are right now and how they got changed and add them in the document 
