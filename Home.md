@@ -68,3 +68,11 @@ also add the git commit id's for each task or stories in jira
 ---
 Do research on whether to use .js or .jsx extensions in frontend.(what is the standard industry procedure?)
 do the screenshots on tabs in frontend UI. How they are right now and how they got changed and add them in the document 
+---
+In the git or word, highlight the part that is modified from version to version
+Make a note of how many types of asserts are there in unit testing 
+Try to learn and prioritize jococo for unit testing of the code. 
+Also try to learn and add the extension of sonarlint.
+try to see how we can configure github actions in local when deployed
+
+Read about RDS and S3 on AWS...
