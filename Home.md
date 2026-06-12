@@ -76,3 +76,4 @@ Also try to learn and add the extension of sonarlint.
 try to see how we can configure github actions in local when deployed
 
 Read about RDS and S3 on AWS...
+learn about libraries and annotations written as of now and get familiar on how to show it in the IDE
