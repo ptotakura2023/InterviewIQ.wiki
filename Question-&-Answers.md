@@ -39,4 +39,5 @@ Q12: why is @AuthenticationPrincipal used in a controller?
 Why Use It?---Reduces Boilerplate: Replaces multiple lines of security lookup code with a single annotation.Direct Access: Injects your custom user details object (e.g., UserDetails or a custom domain user) immediately.Type Safety: Automatically casts the principal to your specified class type.Testability: Makes controllers easier to unit test by allowing you to pass a mock user object into the method.
 
 # # Frontend Libraries
-Q1:
+Q1: Do research on whether to use .js or .jsx extensions in frontend.(what is the standard industry procedure?)
+Usually we use .js and .jsx extensions just to let the compiler know that a file has jsx html in it, or we can simply understand this by seeing the file icon. But, Bundlers handle JSX in .js by default, but Vite explicitly asks for .jsx — so we follow that. Unlike for tsx and ts we need to explicitly mention the extensions as the compiler does not do by default.
