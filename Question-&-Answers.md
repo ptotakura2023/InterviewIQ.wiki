@@ -38,6 +38,14 @@ Q12: why is @AuthenticationPrincipal used in a controller?
 @AuthenticationPrincipal resolves the currently logged-in user directly into a Spring MVC controller method parameter. It eliminates the need to manually fetch the user from the security context.
 Why Use It?---Reduces Boilerplate: Replaces multiple lines of security lookup code with a single annotation.Direct Access: Injects your custom user details object (e.g., UserDetails or a custom domain user) immediately.Type Safety: Automatically casts the principal to your specified class type.Testability: Makes controllers easier to unit test by allowing you to pass a mock user object into the method.
 
+Q13: what is @manyto one fetch = fetchtype.lazy and what are all the different fetchtypes?
+The @ManyToOne(fetch = FetchType.LAZY) annotation tells your application to fetch a parent entity from the database only when you specifically request it. This saves memory and speeds up initial queries because it avoids unnecessary data joining.
+The standard JPA/Hibernate framework features two main FetchType options to control how related data is loaded.
+a) FetchType.LAZY: 
+How it works: Loads the primary entity first without retrieving the related object. It replaces the related object with a "proxy" and fires a background SELECT statement only when you first call the getter method for that relationship.When to use: Recommended by experts for almost all relationships to avoid performance bottlenecks.Watch out for: If your database session closes before you access the lazy-loaded property, you will encounter a LazyInitializationException. 
+b) FetchType.EAGER
+How it works: Immediately pulls all associated relationships in the same initial query using an SQL JOIN.Default behavior: All to-one associations (like @ManyToOne and @OneToOne) are EAGER by default in the standard JPA specification.Watch out for: It acts as a major performance risk. If you load a list of entities, and each is linked to 5 other EAGER entities, it can trigger hundreds of unneeded queries and degrade application performance.
+
 # # Frontend Libraries
 Q1: Do research on whether to use .js or .jsx extensions in frontend.(what is the standard industry procedure?)
 Usually we use .js and .jsx extensions just to let the compiler know that a file has jsx html in it, or we can simply understand this by seeing the file icon. But, Bundlers handle JSX in .js by default, but Vite explicitly asks for .jsx — so we follow that. Unlike for tsx and ts we need to explicitly mention the extensions as the compiler does not do by default.
