@@ -77,3 +77,6 @@ try to see how we can configure github actions in local when deployed
 
 Read about RDS and S3 on AWS...
 learn about libraries and annotations written as of now and get familiar on how to show it in the IDE
+
+---
+Rename the application.java name to other name n=by adding a prefix to it as it appears to be generic
