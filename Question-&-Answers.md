@@ -46,19 +46,7 @@ How it works: Loads the primary entity first without retrieving the related obje
 b) FetchType.EAGER
 How it works: Immediately pulls all associated relationships in the same initial query using an SQL JOIN.Default behavior: All to-one associations (like @ManyToOne and @OneToOne) are EAGER by default in the standard JPA specification.Watch out for: It acts as a major performance risk. If you load a list of entities, and each is linked to 5 other EAGER entities, it can trigger hundreds of unneeded queries and degrade application performance.
 
-# # Backend Dependeencies and how they're used in the code 
-1. Lombok
-Dependency: 
-                <dependency>
-			<groupId>org.projectlombok</groupId>
-			<artifactId>lombok</artifactId>
-			<optional>true</optional>
-		</dependency>
-Usage:
-import lombok.Data;
-import lombok.AllArgsConstructor;
-import lombok.NoArgsConstructor;
-What it does: Removes boilerplate code. Without Lombok, you would write hundreds of lines of getters and setters manually.
+
 # # Frontend Libraries
 Q1: Do research on whether to use .js or .jsx extensions in frontend.(what is the standard industry procedure?)
 Usually we use .js and .jsx extensions just to let the compiler know that a file has jsx html in it, or we can simply understand this by seeing the file icon. But, Bundlers handle JSX in .js by default, but Vite explicitly asks for .jsx — so we follow that. Unlike for tsx and ts we need to explicitly mention the extensions as the compiler does not do by default.
