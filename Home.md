@@ -82,3 +82,7 @@ learn about libraries and annotations written as of now and get familiar on how 
 ---
 Rename the application.java name to other name n=by adding a prefix to it as it appears to be generic
 know about java decompiler and learn how to check the classes behind the dependencies that are installed in pom.xml
+
+---
+
+How is the versioning defined? what does each number define in 1.18.44?
