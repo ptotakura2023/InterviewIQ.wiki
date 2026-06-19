@@ -86,3 +86,21 @@ know about java decompiler and learn how to check the classes behind the depende
 ---
 
 How is the versioning defined? what does each number define in 1.18.44?
+
+---
+
+Handle the issue when we send invalid token in the bearer token. try to include a message.
+
+learn about the access modifiers in constructors? Public, private, protected 
+
+also read about different types of constructors
+
+Read about different types of maven commands (Maven Dependency Tree)
+
+Get to know about the sub packages used in spring-web jar in bind package
+
+Try to do the regression test cases in postman
+
+also create collections for all the requests made through postman
+
+Create three environments for dev, prod, QA in postman
