@@ -112,6 +112,8 @@ Also for the same kind of role there might be multiple openings. Allow the candi
 
 for the private constructor there should be definitely a public constructor. (Read about this)
 
+---
+
 <S extends T> List<S> saveAllAndFlush(Iterable<S> entities); (WHat are S and T ) found inside the jparepository dependency class
 REad about Transient keyword
 REad about final keyword(where we can use it) 
@@ -127,3 +129,4 @@ Know about the logging levels and try to use them in your application while debu
 What is @LogMessage, @message
 
 Try to add application_id to the applications for the candidate 
+Try to document the java, react, sql (all the topics that are included by creating index such as collections, main topics)
