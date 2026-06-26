@@ -104,3 +104,26 @@ Try to do the regression test cases in postman
 also create collections for all the requests made through postman
 
 Create three environments for dev, prod, QA in postman
+
+---
+
+Add some more features in the candidate's dashboard like overall progress, What he's good at, What he/she needs to improve, any pending certifications
+Also for the same kind of role there might be multiple openings. Allow the candidate to apply for multiple positions requiring different experience levels 
+
+for the private constructor there should be definitely a public constructor. (Read about this)
+
+<S extends T> List<S> saveAllAndFlush(Iterable<S> entities); (WHat are S and T ) found inside the jparepository dependency class
+REad about Transient keyword
+REad about final keyword(where we can use it) 
+
+REad about super keyword.. Can we extend the parent class that is using the super keyword if there are multiple extend methods?
+
+In the AbstractEntityInsertAction.class in hibernate.core package from line 239 -265 try to write the hierarchy, how the flow goes from class to class and if possible draw a graph.
+
+Read about default keyword and how it is used in method signatures?
+Read about abstract. Can it be there before a method, variable, class ? 
+what are different types of collections and make a documentation out of it 
+Know about the logging levels and try to use them in your application while debugging
+What is @LogMessage, @message
+
+Try to add application_id to the applications for the candidate 
