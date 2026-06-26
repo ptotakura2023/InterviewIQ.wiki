@@ -50,3 +50,5 @@ How it works: Immediately pulls all associated relationships in the same initial
 # # Frontend Libraries
 Q1: Do research on whether to use .js or .jsx extensions in frontend.(what is the standard industry procedure?)
 Usually we use .js and .jsx extensions just to let the compiler know that a file has jsx html in it, or we can simply understand this by seeing the file icon. But, Bundlers handle JSX in .js by default, but Vite explicitly asks for .jsx — so we follow that. Unlike for tsx and ts we need to explicitly mention the extensions as the compiler does not do by default.
+
+Q2: What is the best way to add the routes in the frontend folder ? Is it through app.jsx or is it by maintaining different folders by keeping app.jsx clean?
