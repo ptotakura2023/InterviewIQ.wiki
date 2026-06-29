@@ -15,6 +15,8 @@ Secrets cannot be exposed (For deployment). They should be encoded and put in se
 
 REad about environmentalise the application.properties with different yaml
 
+
+
 -----
 
 Read about OWASP rules
@@ -130,3 +132,11 @@ What is @LogMessage, @message
 
 Try to add application_id to the applications for the candidate.
 Try to document the java, react, sql (all the topics that are included by creating index such as collections, main topics)
+
+---
+
+Try to run the test in the debug mode 
+REad about Seriazible. Where and How to use it 
+Try to learn bout HAshmap by making an entry into it and know about the hashing sizes and rules
+Read about synchronization. where it is used and its types
+How many classes can exist inside a class. What is a static class?
