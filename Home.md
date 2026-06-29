@@ -114,11 +114,11 @@ for the private constructor there should be definitely a public constructor. (Re
 
 ---
 
-<S extends T> List<S> saveAllAndFlush(Iterable<S> entities); (WHat are S and T ) found inside the jparepository dependency class
+<S extends T> List<S> saveAllAndFlush(Iterable<S> entities); (What are S and T ) found inside the jparepository dependency class
 REad about Transient keyword
-REad about final keyword(where we can use it) 
+REad about final keyword(where we can use it)
 
-REad about super keyword.. Can we extend the parent class that is using the super keyword if there are multiple extend methods?
+Read about super keyword.. Can we extend the parent class that is using the super keyword if there are multiple extend methods?
 
 In the AbstractEntityInsertAction.class in hibernate.core package from line 239 -265 try to write the hierarchy, how the flow goes from class to class and if possible draw a graph.
 
@@ -128,5 +128,5 @@ what are different types of collections and make a documentation out of it
 Know about the logging levels and try to use them in your application while debugging
 What is @LogMessage, @message
 
-Try to add application_id to the applications for the candidate 
+Try to add application_id to the applications for the candidate.
 Try to document the java, react, sql (all the topics that are included by creating index such as collections, main topics)
