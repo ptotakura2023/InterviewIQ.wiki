@@ -140,3 +140,13 @@ REad about Seriazible. Where and How to use it
 Try to learn bout HAshmap by making an entry into it and know about the hashing sizes and rules
 Read about synchronization. where it is used and its types
 How many classes can exist inside a class. What is a static class?
+
+---
+What are all the interfaces other than marker interface?
+learn about Deserialization
+what are all the types of classes? member inner, local class, anonymous class,..
+Try to identify different symbols used to name the classes, methods, keywords
+Read about different types of data structures
+Read about different types of bitwise operator. Try to print the hashcodes that are used in the hashmap done previously
+Check if there is a scope to use redux in UI.
+Also prepare an index on UI on all the terms used as of now 
