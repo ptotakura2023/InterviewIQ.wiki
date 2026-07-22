@@ -150,3 +150,7 @@ Read about different types of data structures
 Read about different types of bitwise operator. Try to print the hashcodes that are used in the hashmap done previously
 Check if there is a scope to use redux in UI.
 Also prepare an index on UI on all the terms used as of now 
+
+
+---
+what are the different parameter names that we can use in the jwt payload? 
