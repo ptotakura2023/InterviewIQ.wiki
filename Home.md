@@ -154,3 +154,18 @@ Also prepare an index on UI on all the terms used as of now
 
 ---
 what are the different parameter names that we can use in the jwt payload? 
+
+---
+
+Read about iterator and spliterator with examples
+
+what are the default methods and read about them
+
+we canimplement an interface but can we also extend an interface. and also implementing the class
+
+
+---
+    <T> T[] toArray(T[] a); List interface example for this method
+
+Read about all types of exceptions list
+
