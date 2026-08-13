@@ -46,6 +46,9 @@ How it works: Loads the primary entity first without retrieving the related obje
 b) FetchType.EAGER
 How it works: Immediately pulls all associated relationships in the same initial query using an SQL JOIN.Default behavior: All to-one associations (like @ManyToOne and @OneToOne) are EAGER by default in the standard JPA specification.Watch out for: It acts as a major performance risk. If you load a list of entities, and each is linked to 5 other EAGER entities, it can trigger hundreds of unneeded queries and degrade application performance.
 
+Q14: REST APIs and SQL interview questions faced in the real interviews...
+Technical interviews, HR interviews, behavioural interviews for FullStack roles.
+
 
 # # Frontend Libraries
 Q1: Do research on whether to use .js or .jsx extensions in frontend.(what is the standard industry procedure?)
