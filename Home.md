@@ -169,3 +169,8 @@ we canimplement an interface but can we also extend an interface. and also imple
 
 Read about all types of exceptions list
 
+----
+Implement Consumer, Function, Predicate, Supplier and also BiConsumer, BiPredicate, BiFunction with examples
+Read the difference between Set and Map
+In the map interface, do a reading from the line 579 to 634 and try to understand the comparingByKey and comparingByValue methods while using map.Entry e
+
