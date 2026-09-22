@@ -174,3 +174,13 @@ Implement Consumer, Function, Predicate, Supplier and also BiConsumer, BiPredica
 Read the difference between Set and Map
 In the map interface, do a reading from the line 579 to 634 and try to understand the comparingByKey and comparingByValue methods while using map.Entry e
 
+---
+Do a reading on-- Can an interface extends or implements a class or vice versa? check all the possible combinations
+Read the differences in functionality between three design patterns of a hashmap 
+1. The Adapter Pattern (Structural)
+2. The Iterator Pattern (Behavioral)
+3. The Factory Method Pattern (Creational)
+
+read about @code annotation
+Read anout hashing and how a hashcode is generated
+
